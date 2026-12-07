@@ -77,3 +77,5 @@ JDK 17, Android API 35's `android.jar`, and R8 8.9.35:
 ANDROID_JAR=/path/to/android.jar R8_JAR=/path/to/r8.jar ./android/build-dex.sh
 ```
 
+Download link:
+https://github.com/eituprocoder/GD-3D-Geode-mod/releases/download/Geode/GD-3D-v0.4.5-android64.geode
