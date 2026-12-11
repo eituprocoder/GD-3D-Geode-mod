@@ -1,6 +1,6 @@
 # GD 3D
 
-GD 3D is a Geode mod that gives Geometry Dash levels a third-person 3D
+GD 3D is a Geode mod that gives Geometry Dash levels a 3D
 presentation while the game handles movement, collisions, music, sound effects,
 checkpoints, and level progress. It works in Classic and Platformer levels.
 
@@ -12,6 +12,15 @@ checkpoints, and level progress. It works in Classic and Platformer levels.
 
 Install the `.geode` package in Geode. Select **3D** in the mod settings or in
 the pause menu. **Original** uses the game's regular view.
+
+## Cameras and colors
+
+- Classic pause menu cycles Side, Three-Quarter and First Person. Auto remains
+  available in Geode settings.
+- Platformer pause menu toggles Orbit and First Person independently of Classic.
+- Object tint is read from the live sprite quad with a displayed-color fallback.
+- The 3D models use the captured object tint as their base color.
+- This source revision requires an Android ARM64 build before installation.
 
 ## Features
 
@@ -43,7 +52,7 @@ the pause menu. **Original** uses the game's regular view.
   OpenGL ES 3 and rate-limited on OpenGL ES 2.
 
 The 3D renderer is for gameplay. The level editor uses Geometry Dash's regular
-view. First-person mode is currently unavailable.
+view.
 
 ## Credits
 
@@ -76,6 +85,3 @@ JDK 17, Android API 35's `android.jar`, and R8 8.9.35:
 ```sh
 ANDROID_JAR=/path/to/android.jar R8_JAR=/path/to/r8.jar ./android/build-dex.sh
 ```
-
-Download link:
-https://github.com/eituprocoder/GD-3D-Geode-mod/releases/download/Geode/GD-3D-v0.4.5-android64.geode
